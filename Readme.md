@@ -36,5 +36,15 @@ I am interested in all areas of data science, artificial intelligence and mathem
 
 📩 Contact me !
 
-[![GitHub](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maxime-lafont-trevisan-9875a019a/) 
+[![GitHub](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maxime-lafont-trevisan-9875a019a/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maxime.lafont-trevisan@usherbrooke.ca)
+
+📂 Où se trouve le script de capture Teams ?
+
+Le script qui télécharge une réunion Teams et génère le PDF des captures se trouve à la racine du dépôt :
+
+```
+/workspace/MaximeLafont/teams_recording_to_pdf.py
+```
+
+Depuis la racine du projet, tu peux aussi le lancer avec `python teams_recording_to_pdf.py` après avoir renseigné ton `user_id` et ton `access_token` dans le fichier.
